@@ -64,3 +64,32 @@ Physical editions count separately only when distinct official packaging, media,
 
 ## Open issues
 Every edition needs individual evidence and verification state; FESTA placeholder names, store exclusives, older Japanese singles, digital releases, collaborations, regional variants and covers remain open. No catalog edits in this audit pass.
+
+## Regional storefront PDF audit — 2026-12-16
+User supplied printed official storefront snapshots, with sold-out products included: KR 30 pages / 123 distinct sales IDs; JP 46 / 198; US 54 / 227. Programmatic extraction of PDF link annotations: union 305 IDs, intersection 121, US-only 106. IDs represent listings, not necessarily distinct editions. Regional shipment and gift differences, random/set listings and historical omissions must not be counted as distinct editions automatically.
+
+### Imported in v0.9
+- ARIRANG T-Shirt CD Box Set: KR p2, sales/57568
+- Happy Vinyl: KR p8, sales/46490
+- My Universe Epiphane alternate CD: KR p19, sales/5336
+- Butter 7-inch vinyl and cassette: KR p20, sales/3668 and 3669
+- ON 7-inch vinyl: KR p24 sales/726; JP p14 confirms ON / ON (Feat. Sia)
+- White Christmas Pink CD and Snowflake CD: KR p28, sales/34493 and 34488
+
+### US exclusive listings requiring edition-vs-bonus verification
+Direct official product URLs use https://shop.weverse.io/en/shop/KRW/artists/2/sales/{id}. IDs extracted from US PDF annotations adjacent to titles.
+| Release | Listings | Sales IDs | US PDF page |
+|---|---|---|---|
+| PTD LIVE | Contact, Connect | 43485,43484 | 8–9 |
+| Echo | I, II, III | 40037,40036,40035 | 9–10 |
+| Happy | Journey, Imagine, Navigate | 33455,33454,33453 | 11–12 |
+| MUSE | Serenade, Blooming | 27755,27754 | 13–14 |
+| RPWP | A, B, C | 25965,25964,25963 | 14–15 |
+| HOTS | Prelude, Interlude | 24200,24181 | 16 |
+| GOLDEN | Substance, Solid, Shine | 19551,19550,19549 | 16–17 |
+| Layover | 3, 2, 1 | 18176,18175,18174 | 17–18 |
+| D-DAY | 02, 01 | 14915,14914 | 18 |
+| FACE | Undefinable, Invisible | 14460,14459 | 18–19 |
+| The Astronaut | 01 | 13101 | 19 |
+
+Other pending: SWIM Single CD sales/55973 (US p12) versus Original & Instrumental CD; ARIRANG ASIA Special gifts; JP first press vs regular and country-specific packaging; FESTA randomized variants. Three existing exclusive entries (GOLDEN Solid and D-DAY 01/02) also require classification review. The 305 IDs have been deduplicated, but not all individual product details have been verified. No claim of full historical discography coverage. v0.9 catalog: 54 releases / 212 edition entries. Deployment unverified.
